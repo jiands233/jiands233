@@ -3,8 +3,7 @@
 Building AI agents and small tools that people actually use.
 把想法做成能用的东西。
 
-Econ undergrad at Henan University (Sino-German program), learning by shipping.
-Currently into personal agents, browser tools, and long-context LLM experiments.
+Just a regular college student learning whatever seems fun.
 
 **Things I've made**
 
