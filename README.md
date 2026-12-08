@@ -1,8 +1,8 @@
 ### Otto Shi
 
-Just making little things for fun.
+Small tools, side projects, and random experiments.
 
-Just a regular college student learning whatever seems fun.
+College student, following whatever catches my eye.
 
 **Things I've made**
 
