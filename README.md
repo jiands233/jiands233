@@ -19,7 +19,7 @@ College student, following whatever catches my eye.
   </picture>
 </a>
 
-↑ this is me, allegedly
+👆 this is me, allegedly
 
 **Elsewhere**
 
