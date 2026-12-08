@@ -1,14 +1,14 @@
 # Hi, I'm Otto Shi 👋
 
-**阶跃星辰（StepFun）员工 · AI Agent & Tools Builder**
+**AI Agent & Tools Builder**
 
-> 在阶跃星辰，探索星辰大海；一路奔向 AGI。
+> 探索星辰大海，一路奔向 AGI。
 >
-> Building useful AI agents at StepFun — exploring the stars, chasing AGI.
+> Exploring the stars, chasing AGI — building useful AI agents along the way.
 
 I'm an economics undergrad at Henan University (Sino-German program), learning by shipping. I turn ideas into small, useful products — especially personal agents, browser tools, and long-context LLM experiments.
 
-- 🔭 **Currently:** exploring AI agents, tool use, and long-context systems at StepFun.
+- 🔭 **Currently:** exploring AI agents, tool use, and long-context systems.
 - 🌱 **Learning:** product thinking, agent reliability, and how to make AI genuinely useful.
 - 🛠️ **Building:** small tools for the browser, macOS, and everyday AI workflows.
 - 💬 **Ask me about:** AI agents, browser automation, macOS tools, or economics.
