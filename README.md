@@ -1,7 +1,6 @@
 ### Otto Shi
 
-Building AI agents and small tools that people actually use.
-把想法做成能用的东西。
+Just making little things for fun.
 
 Just a regular college student learning whatever seems fun.
 
