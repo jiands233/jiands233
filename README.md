@@ -19,6 +19,8 @@ College student, following whatever catches my eye.
   </picture>
 </a>
 
+↑ this is me, allegedly
+
 **Elsewhere**
 
 [ottoshi.com](https://ottoshi.com) · [jiands233@gmail.com](mailto:jiands233@gmail.com)
