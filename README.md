@@ -1,10 +1,10 @@
-### Otto Shi
+# Otto Shi
 
 Small tools, side projects, and random experiments.
 
 College student, following whatever catches my eye.
 
-**Things I've made**
+## Things I've made
 
 - [tab-tidy](https://github.com/jiands233/tab-tidy) · AI tab organizer for Chrome (Manifest V3 + DeepSeek), because self-control wasn't working.
 - [hongloumeng-experiment](https://github.com/jiands233/hongloumeng-experiment) · continuing 红楼梦 with LLMs and traceable evidence, so it looks rigorous instead of chaotic.
@@ -12,7 +12,7 @@ College student, following whatever catches my eye.
 - [bilidown-mac](https://github.com/jiands233/bilidown-mac) / [youtubedown-mac](https://github.com/jiands233/youtubedown-mac) · local video download workflows for macOS, because my watch-later list is already a lost cause.
 - [macos-controller-media-remote](https://github.com/jiands233/macos-controller-media-remote) · use a DualSense or Xbox controller as a Mac media remote, because getting up is overrated.
 
-### GitHub Stats
+## GitHub Stats
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jiands233/jiands233/output/github-snake-dark.svg" />
@@ -29,6 +29,6 @@ College student, following whatever catches my eye.
 
 👆 this is me, allegedly
 
-**Elsewhere**
+## Elsewhere
 
 [ottoshi.com](https://ottoshi.com) · [jiands233@gmail.com](mailto:jiands233@gmail.com)
