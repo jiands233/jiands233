@@ -12,6 +12,10 @@ College student, following whatever catches my eye.
 - [bilidown-mac](https://github.com/jiands233/bilidown-mac) / [youtubedown-mac](https://github.com/jiands233/youtubedown-mac) · local video download workflows for macOS, because my watch-later list is already a lost cause.
 - [macos-controller-media-remote](https://github.com/jiands233/macos-controller-media-remote) · use a DualSense or Xbox controller as a Mac media remote, because getting up is overrated.
 
+### GitHub Stats
+
+[![GitHub Stats](https://ghchart.rshah.org/jiands233)](https://github.com/jiands233)
+
 <a href="https://ghfind.com/u/jiands233?ref=badge">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jiands233?variant=radar&theme=dark" />
