@@ -6,11 +6,11 @@ College student, following whatever catches my eye.
 
 ## Things I've made
 
-- [tab-tidy](https://github.com/jiands233/tab-tidy) · AI tab organizer for Chrome (Manifest V3 + DeepSeek), because self-control wasn't working.
-- [hongloumeng-experiment](https://github.com/jiands233/hongloumeng-experiment) · continuing 红楼梦 with LLMs and traceable evidence, so it looks rigorous instead of chaotic.
-- [IS-LM-Interactive-Model](https://github.com/jiands233/IS-LM-Interactive-Model-macroeconomics) · an interactive macroeconomics simulator, because apparently graphs weren't confusing enough.
-- [bilidown-mac](https://github.com/jiands233/bilidown-mac) / [youtubedown-mac](https://github.com/jiands233/youtubedown-mac) · local video download workflows for macOS, because my watch-later list is already a lost cause.
-- [macos-controller-media-remote](https://github.com/jiands233/macos-controller-media-remote) · use a DualSense or Xbox controller as a Mac media remote, because getting up is overrated.
+- [tab-tidy](https://github.com/jiands233/tab-tidy) · AI tab organizer for Chrome—self-control wasn't working
+- [hongloumeng-experiment](https://github.com/jiands233/hongloumeng-experiment) · continuing 红楼梦 with LLMs—now with receipts
+- [IS-LM-Interactive-Model](https://github.com/jiands233/IS-LM-Interactive-Model-macroeconomics) · macro simulator—graphs weren't confusing enough
+- [bilidown-mac](https://github.com/jiands233/bilidown-mac) / [youtubedown-mac](https://github.com/jiands233/youtubedown-mac) · macOS video downloads—watch-later is hopeless
+- [macos-controller-media-remote](https://github.com/jiands233/macos-controller-media-remote) · controller as a Mac remote—getting up is overrated
 
 ## GitHub Stats
 
@@ -20,6 +20,8 @@ College student, following whatever catches my eye.
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jiands233/jiands233/output/github-snake.svg" width="100%" />
 </picture>
 
+<div align="center">
+
 <a href="https://ghfind.com/u/jiands233?ref=badge">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/jiands233?variant=radar&theme=dark" />
@@ -28,6 +30,8 @@ College student, following whatever catches my eye.
 </a>
 
 👆 this is me, allegedly
+
+</div>
 
 ## Elsewhere
 
