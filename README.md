@@ -14,7 +14,11 @@ College student, following whatever catches my eye.
 
 ### GitHub Stats
 
-[![GitHub Stats](https://ghchart.rshah.org/jiands233)](https://github.com/jiands233)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jiands233/jiands233/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jiands233/jiands233/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jiands233/jiands233/output/github-snake.svg" width="100%" />
+</picture>
 
 <a href="https://ghfind.com/u/jiands233?ref=badge">
   <picture>
